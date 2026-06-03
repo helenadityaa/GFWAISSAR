@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Metedata generated_at_utc="2026-05-28T13:36:10.948193+00:00" description="FULL_FISHING_64 summary generated from real crop manifests">
+  <patch_count>464</patch_count>
+  <ship_record_count>232</ship_record_count>
+  <patch_size>64</patch_size>
+  <rgb_style>opensarship</rgb_style>
+  <source_batches>
+    <batch name="fishing100" patch_count="200" ship_record_count="100" />
+    <batch name="fishing112" patch_count="224" ship_record_count="112" />
+    <batch name="fishing20" patch_count="40" ship_record_count="20" />
+  </source_batches>
+  <scene_counts>
+    <unique_stac_items>108</unique_stac_items>
+    <unique_scene_ids>108</unique_scene_ids>
+  </scene_counts>
+  <categories>
+    <category name="Fishing" count="464" />
+  </categories>
+</Metedata>
